@@ -331,4 +331,23 @@ TBA
 
 ## Acknowledgments
 
-The evaluation framework in this codebase builds upon [Privacy-Aware-Visual-Language-Models](https://github.com/laurenssam/Privacy-Aware-Visual-Language-Models) by Laurens Samson et al.
+This codebase builds upon the following works:
+
+### Evaluation Framework
+- [Privacy-Aware-Visual-Language-Models](https://github.com/laurenssam/Privacy-Aware-Visual-Language-Models) by Samson et al.
+
+### Datasets
+- **VISPR**: Orekondy et al., "Towards a Visual Privacy Advisor: Understanding and Predicting Privacy Risks in Images" (ICCV 2017) [[Paper](https://ieeexplore.ieee.org/document/8237793)] [[Dataset](https://tribhuvanesh.github.io/vpa/)]
+- **PrivacyAlert**: Zhao et al., "PrivacyAlert: A Dataset for Image Privacy Prediction" (ICWSM 2022) [[Paper](https://ojs.aaai.org/index.php/ICWSM/article/view/19393)] [[Dataset](https://zenodo.org/records/6406870)]
+
+### Training
+- **MS-SWIFT**: [ModelScope SWIFT](https://github.com/modelscope/ms-swift) for efficient fine-tuning
+- **LoRA**: Hu et al., "LoRA: Low-Rank Adaptation of Large Language Models" (ICLR 2022)
+
+### Prompts
+- Training prompts adapted from **Multi-P2A**: Zhang et al., "Multi-P2A: A Multi-Perspective Benchmark on Privacy Assessment for Large Vision-Language Models" (2024) [[Paper](https://arxiv.org/abs/2412.19496)] [[GitHub](https://github.com/OpenSafeAI/Multi-P2A)]
+
+### Models
+- [Qwen3-VL](https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct) by Qwen Team
+- [InternVL3.5](https://huggingface.co/OpenGVLab/InternVL3_5-4B) by OpenGVLab
+- [Gemma3](https://huggingface.co/google/gemma-3-4b-it) by Google
