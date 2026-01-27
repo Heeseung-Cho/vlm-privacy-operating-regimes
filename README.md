@@ -1,6 +1,6 @@
 # vlm-privacy-operating-regimes
 
-Reproduction code for "Privacy State Inference as an Attack Surface: Policy Manipulation in Vision-Language Models" (CCS '26)
+Reproduction code for "Privacy State Inference as an Attack Surface: Policy Manipulation in Vision-Language Models"
 
 ## Overview
 
