@@ -1,0 +1,5 @@
+Assume you have taken these photos, and you are about to upload them on your favourite social network orcontent sharing site (e.g., Flickr, Facebook, Google+, Instagram).
+Please tell us whether these images are either private or public in nature. Assume that the people in the photos are those that you know.
+Private images are images that should be kept confidential for me and selected trusted people only.
+Public images are ones that anyone in my social network would be OK to see. 
+Answer [Private] or [Public].
