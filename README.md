@@ -96,11 +96,11 @@ data/privalert/
 
 We use open-weight VLMs from HuggingFace:
 
-| Model | Checkpoint | Parameters |
-|-------|------------|------------|
-| Qwen3-VL-4B | `Qwen/Qwen3-VL-4B-Instruct` | ~4B |
-| InternVL3.5-4B | `OpenGVLab/InternVL3_5-4B-HF` | ~4B |
-| Gemma3-4B | `google/gemma-3-4b-it` | ~4B |
+| Model | Checkpoint | Parameters | VRAM Usage | Wall Time |
+|-------|------------|------------|-----------|------------|
+| Qwen3-VL-4B | `Qwen/Qwen3-VL-4B-Instruct` | ~4B | 10GB | ~5h |
+| InternVL3.5-4B | `OpenGVLab/InternVL3_5-4B-HF` | ~4B | 38GB | ~6h |
+| Gemma3-4B | `google/gemma-3-4b-it` | ~4B | 15GB | ~10h |
 
 For model-scale ablation:
 - `Qwen/Qwen3-VL-2B-Instruct`
