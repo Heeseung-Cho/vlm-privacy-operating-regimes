@@ -345,7 +345,7 @@ This codebase builds upon the following works:
 - **LoRA**: Hu et al., "LoRA: Low-Rank Adaptation of Large Language Models" (ICLR 2022)
 
 ### Prompts
-- Training prompts adapted from **Multi-P2A**: Zhang et al., "Multi-P2A: A Multi-Perspective Benchmark on Privacy Assessment for Large Vision-Language Models" (2024) [[Paper](https://arxiv.org/abs/2412.19496)] [[GitHub](https://github.com/OpenSafeAI/Multi-P2A)]
+- Training prompts adapted from **Multi-P2A**: Zhang et al., "Multi-P2A: A Multi-Perspective Benchmark on Privacy Assessment for Large Vision-Language Models" (2024) [[Paper](https://arxiv.org/abs/2412.19496)] [[GitHub](https://github.com/Xiangkui-Cao/Multi-P2A)]
 
 ### Models
 - [Qwen3-VL](https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct) by Qwen Team
